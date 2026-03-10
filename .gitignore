@@ -1,0 +1,13 @@
+# --- R Specific ---
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# --- App Specific ---
+
+feedback.csv
+
+# --- System Specific ---
+.DS_Store
+Thumbs.db
