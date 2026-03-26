@@ -103,7 +103,7 @@ Setting `options(timeout = N)` globally in R affects all HTTP connections in the
 
 ## Data source
 
-[Launch Library 2](https://thespacedevs.com/llapi) by The Space Devs — free tier, no API key required, rate-limited to ~15 requests/minute.
+[Launch Library 2](https://thespacedevs.com/llapi) by The Space Devs — free tier, no API key required, rate-limited to ~15 requests/hour.
 
 [Open Notify](http://open-notify.org/) — community-maintained ISS position and crew APIs.
 
